@@ -1,4 +1,6 @@
 # GX-TGVAE
+Current Status: Methodology and Architecture Design Completed. Implementation (PyTorch) is in progress.
+
 GraphXForm-based Transformer Graph VAE for Chemically Valid Molecular Design
 
 
